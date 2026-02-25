@@ -1,5 +1,5 @@
 {
-  "name": "fraud-dashboard",
+  "name": "fraud-dashboard",`n  "homepage": "https://prakash9413.github.io/fraud-dashboard",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -7,14 +7,17 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^13.5.0",
+    "gh-pages": "^6.3.0",
+    "lucide-react": "^0.575.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-scripts": "5.0.1",
+    "recharts": "^3.7.0",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "react-scripts build",`n    "predeploy": "npm run build",`n    "deploy": "gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
